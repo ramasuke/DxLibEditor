@@ -1,0 +1,7 @@
+# スカルプトとウェイト。モデルを開いて --tool 1 で始める。
+shot ../../test_output/shots/c1.png
+drag 700 330 820 350
+drag 700 330 820 350
+shot ../../test_output/shots/c2.png
+key Ctrl+Z
+shot ../../test_output/shots/c3.png

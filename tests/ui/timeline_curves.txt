@@ -1,0 +1,31 @@
+# タイムラインで、カーブを出して値をドラッグし、動き方を変える。samples/robot.fbx を開く。
+wait 1
+click 544 606
+click 362 643
+wait 1
+shot ../../test_output/shots/k1.png
+click 712 817
+wait 1
+click 368 714
+wait 1
+shot ../../test_output/shots/k2.png
+click 43 188
+wait 1
+click 116 236
+wait 1
+move 1000 870
+wait 1
+shot ../../test_output/shots/k3.png
+drag 868 797 868 835
+wait 1
+move 1000 870
+wait 1
+shot ../../test_output/shots/k4.png
+click 503 714
+wait 1
+shot ../../test_output/shots/k5.png
+click 583 412
+wait 1
+move 1000 870
+wait 4
+shot ../../test_output/shots/k6.png

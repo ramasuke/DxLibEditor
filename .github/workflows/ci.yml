@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+
+      # 公式サイトに毎回取りに行かないように、zip を残しておく。
+      - uses: actions/cache@v4
+        with:
+          path: external/_dl
+          key: dxlib-${{ hashFiles('scripts/fetch_dxlib.ps1') }}
+
+      - name: Fetch DX Library
+        shell: powershell
+        run: ./scripts/fetch_dxlib.ps1
+
+      - name: Build
+        shell: cmd
+        run: |
+          for /f "usebackq delims=" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath`) do call "%%i\VC\Auxiliary\Build\vcvars64.bat"
+          cmake --preset release || exit /b 1
+          cmake --build --preset release || exit /b 1
+
+      - name: Test
+        run: ctest --preset release -LE gpu
+
+      # DX ライブラリは Direct3D が無いとモデルを扱えない。借りた PC に GPU は無いので、失敗しても止めない。
+      - name: Test (needs Direct3D)
+        continue-on-error: true
+        run: ctest --preset release -L gpu
+
+      - name: Package
+        run: cmake --build --preset release --target package blender_addon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DxLibEditor-win64
+          path: build/release/package/*.zip

@@ -1,0 +1,50 @@
+# シェイプ (モーフ) を足して、形を直し、つまみとキーで動かす。--new で開く。
+wait 2
+click 1192 466
+wait 1
+click 1262 586
+wait 1
+move 730 400
+key A
+key S
+key 2
+key Enter
+wait 1
+shot ../../test_output/shots/s1.png
+key Tab
+wait 1
+shot ../../test_output/shots/s2.png
+click 1495 448
+wait 2
+shot ../../test_output/shots/s3.png
+click 1577 448
+wait 2
+shot ../../test_output/shots/s4.png
+click 365 643
+click 780 606
+wait 1
+click 1550 448
+wait 2
+shot ../../test_output/shots/s5.png
+click 690 606
+wait 2
+shot ../../test_output/shots/s6.png
+click 1262 586
+wait 1
+click 1380 219
+wait 1
+shot ../../test_output/shots/s7.png
+click 1300 245
+wait 1
+shot ../../test_output/shots/s8.png
+key Ctrl+Z
+wait 1
+shot ../../test_output/shots/s9.png
+key Tab
+wait 1
+click 1223 518
+wait 1
+shot ../../test_output/shots/s10.png
+click 1309 549
+wait 1
+shot ../../test_output/shots/s11.png

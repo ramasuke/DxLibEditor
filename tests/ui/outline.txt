@@ -1,0 +1,25 @@
+# 形の編集の「頂点」のメニューで、輪郭線を出さない。--new で開く。
+wait 1
+click 40 106
+wait 1
+key Tab
+wait 1
+shot ../../test_output/shots/o1.png
+click 808 253
+wait 1
+click 279 13
+wait 1
+shot ../../test_output/shots/o2.png
+click 326 189
+wait 1
+key Alt+A
+wait 1
+click 154 13
+wait 1
+shot ../../test_output/shots/o3.png
+click 216 237
+wait 1
+shot ../../test_output/shots/o4.png
+key Tab
+wait 2
+shot ../../test_output/shots/o5.png

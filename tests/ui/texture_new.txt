@@ -1,0 +1,15 @@
+# 画像の無いマテリアルに白い画像を作って、左右対称で塗る。samples/robot.fbx を開く。
+wait 1
+click 40 106
+wait 1
+click 378 45
+wait 1
+click 360 197
+wait 1
+click 1360 321
+wait 2
+shot ../../test_output/shots/n1.png
+click 489 45
+drag 700 330 712 370
+wait 1
+shot ../../test_output/shots/n2.png

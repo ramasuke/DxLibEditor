@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+id = "dxlibeditor"
+version = "0.1.0"
+name = "DxLibEditor (.mv1 Export)"
+tagline = "Export DX Library .mv1 models and preview them in DxLibEditor"
+maintainer = "ramasuke"
+type = "add-on"
+website = "https://github.com/ramasuke/DxLibEditor"
+tags = ["Import-Export"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:MIT"]
+copyright = ["2026 ramasuke"]
+
+# 変換の道具 (dxlibeditor-cli.exe) が Windows の x64 だけ。
+platforms = ["windows-x64"]
+
+[permissions]
+files = "Write .mv1 models and textures next to them"

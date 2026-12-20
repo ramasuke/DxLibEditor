@@ -1,0 +1,15 @@
+# 別のモデルから動きを移す。samples/robot.fbx を開いて、同じファイルの動きを移す。
+wait 1
+motion ../../samples/robot.fbx
+wait 1
+shot ../../test_output/shots/m0.png
+click 568 282
+click 917 496
+wait 1
+shot ../../test_output/shots/m1.png
+click 830 527
+wait 1
+shot ../../test_output/shots/m2.png
+click 605 711
+wait 2
+shot ../../test_output/shots/m3.png

@@ -1,0 +1,41 @@
+# 箱に画像を作って塗り、形の編集の UV の画面に画像が敷かれるのを見る。--new で開く。
+wait 1
+click 40 106
+wait 1
+click 378 45
+wait 1
+click 360 197
+wait 1
+click 1360 246
+wait 2
+drag 600 300 760 420
+wait 1
+click 378 45
+wait 1
+click 360 101
+wait 2
+move 700 400
+key A
+click 334 79
+wait 2
+move 1000 300
+wait 1
+shot ../../test_output/shots/w1.png
+key A
+wait 1
+key S
+key 0
+key Period
+key 5
+key Enter
+wait 1
+shot ../../test_output/shots/w2.png
+click 378 45
+wait 1
+click 360 197
+wait 2
+drag 420 470 560 470
+wait 1
+move 1000 300
+wait 1
+shot ../../test_output/shots/w3.png

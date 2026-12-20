@@ -1,0 +1,41 @@
+# タイムラインの「クリップ…」のメニューを実行して、結果を見る。samples/robot.fbx を開く。
+wait 1
+click 544 606
+click 362 643
+wait 1
+shot ../../test_output/shots/c0.png
+click 539 680
+wait 1
+shot ../../test_output/shots/c1.png
+click 603 716
+wait 2
+move 1000 300
+wait 1
+shot ../../test_output/shots/c2.png
+key Ctrl+Z
+wait 2
+click 539 680
+wait 1
+click 647 740
+wait 2
+move 1000 300
+wait 1
+shot ../../test_output/shots/c3.png
+key Ctrl+Z
+wait 2
+click 539 680
+wait 1
+click 657 764
+wait 2
+move 1000 300
+wait 1
+shot ../../test_output/shots/c4.png
+key Ctrl+Z
+wait 2
+click 539 680
+wait 1
+click 600 853
+wait 2
+move 1000 300
+wait 1
+shot ../../test_output/shots/c5.png

@@ -1,0 +1,87 @@
+# 骨を作って箱に付け、ポーズを付けて、キーを動かして、カーブを見る。--new で開く。
+click 365 45
+click 354 221
+wait 1
+move 731 450
+key E
+key Y
+key 1
+key Enter
+wait 1
+key E
+key Y
+key 5
+key 0
+key Enter
+wait 1
+key E
+key Y
+key 5
+key 0
+key Enter
+wait 1
+shot ../../test_output/shots/t1.png
+# 自動でウェイト。
+key Alt+A
+click 146 13
+click 260 149
+wait 2
+move 480 160
+shot ../../test_output/shots/t2.png
+click 480 183
+wait 2
+# ポーズを付ける。クリップは自動でできる。
+key Ctrl+Tab
+click 365 643
+move 731 280
+click 731 280
+key I
+wait 1
+drag 600 700 700 700
+shot ../../test_output/shots/t3.png
+move 731 280
+key R
+key Z
+key 4
+key 0
+key Enter
+wait 1
+shot ../../test_output/shots/t4.png
+# 30 フレームへ動かして、もう 1 つキーを打つ。
+wait 1
+drag 530 746 812 746
+wait 1
+shot ../../test_output/shots/t5.png
+move 731 280
+key R
+key Z
+key Minus
+key 8
+key 0
+key Enter
+wait 1
+shot ../../test_output/shots/t6.png
+# キーを 10 フレーム先へずらす。
+click 811 795
+move 820 820
+key G
+key 1
+key 0
+key Enter
+wait 1
+shot ../../test_output/shots/t7.png
+# 動き方の窓。
+click 469 714
+wait 2
+shot ../../test_output/shots/t8.png
+key Escape
+wait 1
+# カーブ。
+click 368 714
+wait 2
+shot ../../test_output/shots/t9.png
+# クリップのメニュー。
+click 538 680
+wait 2
+shot ../../test_output/shots/t10.png
+key Escape

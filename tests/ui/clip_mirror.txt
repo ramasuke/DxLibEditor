@@ -1,0 +1,19 @@
+# タイムラインの「クリップ…」→「左右を逆にする」のあとの見た目。samples/robot.fbx を開く。
+wait 1
+click 544 606
+click 362 643
+wait 1
+shot ../../test_output/shots/r0.png
+click 539 680
+wait 1
+click 603 716
+wait 1
+move 1000 300
+shot ../../test_output/shots/r1.png
+wait 5
+shot ../../test_output/shots/r2.png
+click 544 606
+wait 2
+click 544 606
+wait 2
+shot ../../test_output/shots/r3.png

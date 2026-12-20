@@ -1,0 +1,17 @@
+{
+  "format": "dxlibeditor-recipe",
+  "version": 1,
+  "fill_ambient": true,
+  "clips": {
+    "Rig|Walk": [
+      {
+        "name": "Walk"
+      }
+    ],
+    "Rig|Wave": [
+      {
+        "name": "Wave"
+      }
+    ]
+  }
+}

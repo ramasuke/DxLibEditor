@@ -1,0 +1,20 @@
+# アルファ用の画像。旗の白いところが透ければよい。準備: test_output/alpha_ui/ に
+# tests/data/flag.fbx・cloth.png と、白黒の市松の mask.png (64x64、16 ドットのます) を置き、
+# flag.dxe.json に {"format": "dxlibeditor-recipe", "version": 1, "texture_options":
+# {"base_color_texture": {..., "alpha": "mask.png"}}} と書いてから、flag.fbx を開く。
+wait 1
+click 1386 40
+wait 1
+shot ../../test_output/shots/a1.png
+click 544 606
+click 455 675
+move 730 300
+key Keypad1
+wait 1
+shot ../../test_output/shots/a2.png
+click 1482 209
+wait 1
+shot ../../test_output/shots/a3.png
+key Ctrl+Z
+wait 1
+shot ../../test_output/shots/a4.png

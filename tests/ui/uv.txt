@@ -1,0 +1,24 @@
+# 箱の UV を開いて、UV の画面で動かす。
+key Tab
+click 333 79
+wait 3
+move 500 400
+key A
+key U
+wait 1
+shot ../../test_output/shots/u1.png
+# 点を 1 つ選んで動かす。
+move 950 400
+key A
+shot ../../test_output/shots/u2.png
+key R
+key 3
+key 0
+shot ../../test_output/shots/u3.png
+key Enter
+key S
+key 0
+key Period
+key 5
+key Enter
+shot ../../test_output/shots/u4.png

@@ -1,0 +1,39 @@
+# トゥーンで描いて輪郭線を付け、形の編集で 1 つの頂点の輪郭線を出さない。--new で開く。
+wait 1
+click 40 106
+wait 1
+click 1316 40
+wait 1
+shot ../../test_output/shots/t1.png
+click 1183 784
+wait 2
+shot ../../test_output/shots/t2.png
+move 1380 600
+wheel -10
+wait 1
+shot ../../test_output/shots/t3.png
+hold Ctrl
+click 1413 743
+release Ctrl
+wait 1
+key Ctrl+A
+type 3
+key Enter
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/t4.png
+move 700 400
+key Tab
+wait 1
+click 801 587
+wait 1
+click 279 13
+wait 1
+click 326 189
+wait 1
+key Tab
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/t5.png

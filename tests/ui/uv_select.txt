@@ -1,0 +1,21 @@
+# UV の画面で、画像を下に敷いて、クリックと囲むで選ぶ。samples/robot.fbx を開く。
+wait 1
+click 544 606
+click 40 106
+wait 1
+move 700 400
+key Tab
+wait 1
+key 3
+key A
+click 334 79
+wait 2
+move 1000 400
+wait 1
+shot ../../test_output/shots/v1.png
+click 843 380
+wait 1
+shot ../../test_output/shots/v2.png
+drag 870 200 1010 330
+wait 1
+shot ../../test_output/shots/v3.png

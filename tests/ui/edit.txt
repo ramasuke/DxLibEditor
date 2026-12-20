@@ -1,0 +1,47 @@
+# 箱を動かして、形を編集する。
+click 650 350
+move 640 400
+key G
+key X
+key 3
+key 0
+shot ../../test_output/shots/a1.png
+key Enter
+shot ../../test_output/shots/a2.png
+key Tab
+key 3
+click 640 380
+shot ../../test_output/shots/a3.png
+key E
+key 4
+key 0
+shot ../../test_output/shots/a4.png
+key Enter
+shot ../../test_output/shots/a5.png
+key I
+move 660 385
+move 690 400
+click 690 400
+shot ../../test_output/shots/a6.png
+key Ctrl+R
+move 860 400
+wait 1
+wheel 1
+wheel 1
+shot ../../test_output/shots/a7.png
+click 860 400
+shot ../../test_output/shots/a8.png
+key A
+key Ctrl+B
+move 900 420
+move 910 430
+click 910 430
+shot ../../test_output/shots/a9.png
+key Ctrl+Z
+key F3
+type ほそ
+shot ../../test_output/shots/a10.png
+key Escape
+key Tab
+shot ../../test_output/shots/a11.png
+save ../../test_output/shots/edit.dxe

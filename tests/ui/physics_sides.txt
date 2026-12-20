@@ -1,0 +1,25 @@
+# 物理のパネルで、2 本の連なり (両足) に剛体を付けて、横にもつなぐ。samples/robot.fbx を開く。
+wait 1
+click 544 606
+click 1510 40
+click 43 188
+click 116 236
+hold Shift
+click 116 284
+release Shift
+wait 1
+click 1247 135
+wait 2
+click 1300 326
+wait 1
+shot ../../test_output/shots/s1.png
+click 1420 639
+wait 1
+shot ../../test_output/shots/s2.png
+click 1400 687
+wait 1
+click 1262 673
+wait 2
+click 1300 326
+wait 1
+shot ../../test_output/shots/s3.png

@@ -1,0 +1,37 @@
+# 画像に塗るモードで、UV の画面に塗っている画像を出し、UV の画面で塗る・色を拾う。--new で開く。
+wait 1
+click 40 106
+wait 1
+click 378 45
+wait 1
+click 360 197
+wait 1
+click 1360 246
+wait 2
+drag 600 300 760 420
+wait 1
+shot ../../test_output/shots/u1.png
+click 590 45
+wait 2
+move 1000 300
+wait 1
+shot ../../test_output/shots/u2.png
+drag 820 480 1080 230
+wait 1
+move 1000 300
+wait 1
+shot ../../test_output/shots/u3.png
+move 1060 500
+key S
+wait 1
+move 640 450
+wait 1
+shot ../../test_output/shots/u4.png
+key Ctrl+Z
+wait 1
+shot ../../test_output/shots/u5.png
+move 470 370
+wait 1
+key S
+wait 1
+shot ../../test_output/shots/u6.png

@@ -1,0 +1,17 @@
+# 複製して動かす。--new で開く。Shift+D で箱を複製して X に動かし、元に戻すの 1 回で消える。
+wait 1
+click 40 106
+wait 1
+move 730 400
+key Shift+D
+key X
+key 3
+key Enter
+wait 1
+shot ../../test_output/shots/d1.png
+key Ctrl+Z
+wait 1
+shot ../../test_output/shots/d2.png
+key Ctrl+Y
+wait 1
+shot ../../test_output/shots/d3.png

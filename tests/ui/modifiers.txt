@@ -1,0 +1,140 @@
+# 形の編集の「加工」のメニューを、箱に順にかけて見る。--new で開く。
+wait 1
+click 40 106
+wait 1
+move 700 400
+key Tab
+wait 1
+key A
+click 389 13
+wait 1
+click 450 45
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m1.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1
+click 389 13
+wait 1
+click 450 69
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m2.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1
+click 389 13
+wait 1
+click 450 93
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m3.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1
+click 389 13
+wait 1
+click 450 117
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m4.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1
+click 389 13
+wait 1
+click 450 141
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m5.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1
+click 389 13
+wait 1
+click 450 165
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m6.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1
+click 389 13
+wait 1
+click 450 189
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m7.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1
+click 389 13
+wait 1
+click 450 285
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m8.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1
+click 389 13
+wait 1
+click 450 309
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m9.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1
+click 389 13
+wait 1
+click 450 333
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m10.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1
+click 389 13
+wait 1
+click 450 357
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/m11.png
+move 700 400
+key Ctrl+Z
+wait 1
+key A
+wait 1

@@ -1,0 +1,19 @@
+BasedOnStyle: Google
+ColumnLimit: 100
+ReflowComments: false
+DerivePointerAlignment: false
+UseTab: ForIndentation
+IndentWidth: 4
+TabWidth: 4
+AccessModifierOffset: -4
+BreakBeforeBraces: Allman
+BinPackParameters: false
+IncludeCategories:
+  - Regex: '^<gtest/'
+    Priority: 3
+  - Regex: '^<.*\.h>'
+    Priority: 1
+  - Regex: '^<.*'
+    Priority: 2
+  - Regex: '.*'
+    Priority: 4

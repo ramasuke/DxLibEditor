@@ -1,0 +1,40 @@
+# ほかの選び方と、なだらかな移動・ナイフ。
+key Tab
+key 2
+click 820 400
+shot ../../test_output/shots/b1.png
+key 1
+drag 450 180 700 560
+shot ../../test_output/shots/b2.png
+key Alt+A
+key O
+click 488 223
+key G
+move 480 190
+shot ../../test_output/shots/b3.png
+key Escape
+key O
+key 3
+click 640 380
+key K
+click 420 300
+click 760 640
+shot ../../test_output/shots/b4.png
+key Enter
+shot ../../test_output/shots/b5.png
+key X
+shot ../../test_output/shots/b6.png
+key Escape
+key Tab
+key Shift+D
+move 700 400
+key X
+key 1
+key 5
+key 0
+key Enter
+shot ../../test_output/shots/b7.png
+key Ctrl+Z
+shot ../../test_output/shots/b8.png
+key Shift+A
+shot ../../test_output/shots/b9.png

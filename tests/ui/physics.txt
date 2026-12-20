@@ -1,0 +1,29 @@
+# 物理のパネルで、骨の拡大を焼き込んでから、骨の連なりに剛体を付けて、物理を動かして見る。
+# samples/robot.fbx を開く。
+wait 1
+click 544 606
+click 1510 40
+click 43 188
+click 116 236
+wait 1
+shot ../../test_output/shots/f1.png
+click 1247 135
+wait 2
+shot ../../test_output/shots/f2.png
+click 1300 326
+wait 1
+shot ../../test_output/shots/f3a.png
+click 1262 639
+wait 2
+shot ../../test_output/shots/f3.png
+click 1300 326
+wait 1
+click 1183 111
+wait 2
+shot ../../test_output/shots/f4.png
+click 544 606
+wait 2
+shot ../../test_output/shots/f5.png
+click 544 606
+click 1357 111
+shot ../../test_output/shots/f6.png

@@ -1,0 +1,43 @@
+# 形の編集で、複製してずらした箱を、選んだ形として引く・足す・重なり。--new で開く。
+wait 1
+click 40 106
+wait 1
+move 700 400
+key Tab
+wait 1
+key A
+key Shift+D
+wait 1
+key X
+key 5
+key 0
+key Enter
+wait 1
+shot ../../test_output/shots/b1.png
+click 389 13
+wait 1
+click 450 213
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/b2.png
+move 700 400
+key Ctrl+Z
+wait 1
+click 389 13
+wait 1
+click 450 237
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/b3.png
+move 700 400
+key Ctrl+Z
+wait 1
+click 389 13
+wait 1
+click 450 261
+wait 2
+move 1000 750
+wait 1
+shot ../../test_output/shots/b4.png
